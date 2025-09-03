@@ -1,0 +1,9 @@
+.header-container {
+  display: flex;
+  align-items: center;
+  height: 20vh;
+}
+
+.header-image {
+  width: 20%;
+}

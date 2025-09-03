@@ -1,0 +1,21 @@
+.project-container {
+  list-style: none;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  width: 200px;
+  box-shadow: 0 0 10px #ccc;
+  border-radius: 10px;
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.project-name {
+  font-size: 18px;
+  margin-top: 10px;
+  font-weight: 600;
+}
