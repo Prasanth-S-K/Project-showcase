@@ -1,5 +1,4 @@
 import {Component} from 'react'
-import {ThreeDots} from 'react-loader-spinner'
 import Project from './components/Project'
 import Header from './components/Header'
 import './App.css'
@@ -115,3 +114,4 @@ class App extends Component {
 }
 
 export default App
+// Link : https://SpKProjects.ccbp.tech
